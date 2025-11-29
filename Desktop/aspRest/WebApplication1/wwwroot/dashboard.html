@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Transactions Dashboard</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <nav class="main-nav">
+      <a href="/dashboard.html">Dashboard</a>
+      <a href="/patients.html">Patients</a>
+      <a href="/transactions.html">Transactions</a>
+    </nav>
+    <h1>Transactions Dashboard</h1>
+
+    <div class="summary">
+      <div class="card">
+        <strong>Total Transactions</strong>
+        <div id="total-transactions">—</div>
+      </div>
+      <div class="card">
+        <strong>Total Revenue</strong>
+        <div id="total-revenue">—</div>
+      </div>
+      <div class="card">
+        <strong>Recent Transactions</strong>
+        <div id="recent-count">—</div>
+      </div>
+    </div>
+
+    <h2>12-Month Revenue Trend</h2>
+    <canvas id="revenueChart"></canvas>
+
+    <h2>Recent Transactions</h2>
+    <table>
+      <thead><tr><th>ID</th><th>Patient</th><th>Service</th><th>Amount</th><th>Date</th><th>Status</th></tr></thead>
+      <tbody id="recent-table"></tbody>
+    </table>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="/dashboard.js"></script>
+    <script src="/nav.js"></script>
+  </body>
+</html>

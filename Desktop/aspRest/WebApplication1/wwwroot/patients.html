@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Patient Management</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <nav class="main-nav">
+      <a href="/dashboard.html">Dashboard</a>
+      <a href="/patients.html">Patients</a>
+      <a href="/transactions.html">Transactions</a>
+    </nav>
+    <h1>Patient Management</h1>
+
+    <section>
+      <h2>Patients</h2>
+      <button id="refreshBtn">Refresh</button>
+      <table>
+        <thead><tr><th>ID</th><th>Name</th><th>DOB</th><th>Contact</th><th>MRN</th><th>Actions</th></tr></thead>
+        <tbody id="patients-table"></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2 id="form-title">Add Patient</h2>
+      <form id="patient-form">
+        <div class="form-row"><label for="name">Name</label><input id="name" name="name" required></div>
+        <div class="form-row"><label for="dob">Date of Birth</label><input id="dob" name="dateOfBirth" type="date" required></div>
+        <div class="form-row"><label for="contact">Contact Info</label><input id="contact" name="contactInfo" required></div>
+        <div class="form-row"><label for="mrn">Medical Record Number</label><input id="mrn" name="medicalRecordNumber" required></div>
+        <div class="controls">
+          <button type="submit" id="saveBtn">Save</button>
+          <button type="button" id="cancelEditBtn" style="display:none">Cancel</button>
+        </div>
+        <input type="hidden" id="editingId">
+      </form>
+    </section>
+
+    <script src="/patients.js"></script>
+    <script src="/nav.js"></script>
+  </body>
+</html>
