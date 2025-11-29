@@ -1,0 +1,23 @@
+# Ignore build outputs
+/WebApplication1/bin/
+/WebApplication1/obj/
+
+# SQLite DB file
+/WebApplication1/patients.db
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VSCode
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# NuGet packages and caches
+/.nuget/
+/*.nupkg
